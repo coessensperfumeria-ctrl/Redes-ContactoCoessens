@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coessens Perfumería - Enlaces Directos</title>
+    <!-- Carga de Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- VUELVE A LAS FUENTES ORIGINALES: Playfair Display (Título) y Cormorant Garamond (Cuerpo) -->
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Playfair+Display:wght@400;600;700;900&display=swap" rel="stylesheet">
+    <style>
+        /* Configuración de las fuentes personalizadas */
+        body {
+            /* Fuente principal para el cuerpo y botones */
+            font-family: 'Cormorant Garamond', serif; 
+        }
+        /* Fuente para el título principal */
+        .font-title {
+            font-family: 'Playfair Display', serif;
+        }
+        /* La fuente Cormorant Garamond se usará para la descripción y el cuerpo */
+        .font-description {
+            font-family: 'Cormorant Garamond', serif;
+        }
+        /* CLASE PARA ÍCONOS GRANDES (Instagram, TikTok) */
+        .icon-lg {
+            width: 2rem; /* w-8 */
+            height: 2rem; /* h-8 */
+        }
+        /* CLASE PARA ÍCONOS ESTÁNDAR */
+        .icon-md {
+            width: 1.75rem; /* w-7 */
+            height: 1.75rem; /* h-7 */
+        }
+    </style>
+    <script>
+        // Configuración de Tailwind para usar los colores y fuentes de tu marca
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'bg-primary': '#2c4a40',    /* Verde Bosque Profundo */
+                        'text-light': '#e8d7b8',    /* Oro Claro */
+                        'accent-gold': '#d4a762',   /* Oro Elegante (Botones/Bordes) */
+                        'bg-secondary': '#3b5a4e',  /* Verde Musgo (Hover) */
+                    },
+                    fontFamily: {
+                        playfair: ['Playfair Display', 'serif'],
+                        garamond: ['Cormorant Garamond', 'serif'],
+                    },
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-bg-primary min-h-screen flex items-center justify-center p-4">
+
+    <!-- Contenedor Principal (Centrado y con estilo lujoso) -->
+    <div class="w-full max-w-xl bg-bg-secondary p-8 md:p-10 rounded-3xl shadow-2xl border border-accent-gold/50">
+
+        <!-- Sección de Perfil / Header -->
+        <header class="text-center mb-8">
+            <!-- Sección de Imagen de Perfil/Logo -->
+            <div class="mx-auto w-32 h-32 rounded-full overflow-hidden mb-4 border-4 border-accent-gold shadow-lg">
+                <!-- 
+                    *** IMAGEN DE PERFIL: CAMBIO IMPORTANTE ***
+                    Se eliminó el 'p-1' (padding) para que la imagen se acerque al borde, viéndose más grande y nítida.
+                -->
+                <img src="img/logo.jpeg" 
+                     alt="Logo de Coessens Perfumería" 
+                     class="w-full h-full object-cover bg-bg-primary"
+                     onerror="this.src='https://placehold.co/128x128/3b5a4e/e8d7b8?text=Error'">
+            </div>
+            
+            <!-- TÍTULO: TAMAÑO REDUCIDO (text-3xl), NEGRITA REDUCIDA (font-semibold) -->
+            <h1 class="text-3xl md:text-4xl font-title font-semibold text-accent-gold mb-1 leading-tight tracking-wider">
+                Coessens Perfumería
+            </h1>
+            <!-- DESCRIPCIÓN: Vuelve a Cormorant Garamond -->
+            <p class="text-lg text-text-light font-description mb-1">
+                Descubre fragancias que no solo tienen un aroma increíble, generan un impacto y perduran.
+            </p>
+            <p class="text-base text-accent-gold/80 font-description italic">
+                Macerados Artesanalmente
+            </p>
+        </header>
+
+        <!-- Contenedor de Enlaces -->
+        <main class="space-y-4">
+
+            <!-- 1. Botón de WhatsApp -->
+            <a href="https://wa.me/573009816287?text=Hola,%20quisiera%20m%C3%A1s%20informaci%C3%B3n%20sobre%20sus%20esencias." target="_blank" class="link-button group">
+                <div class="flex items-center justify-between w-full">
+                    <span class="flex items-center">
+                        <!-- ICONO: Tamaño Estándar (icon-md / w-7 h-7). Se añade 'icon-filter' para aplicar el filtro de color en hover -->
+                        <img src="img/whatsicon.png" alt="Icono de WhatsApp" class="icon-md mr-4 object-contain icon-filter">
+                        Contáctanos por WhatsApp
+                    </span>
+                    <svg class="w-7 h-7 opacity-70 group-hover:opacity-100 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+                </div>
+            </a>
+
+            <!-- 2. Botón de Instagram -->
+            <a href="https://www.instagram.com/coessens_perfumeria?igsh=MXU1NWI2dG5nMGl2dw==&utm_source=ig_contact_invite" target="_blank" class="link-button group">
+                <div class="flex items-center justify-between w-full">
+                    <span class="flex items-center">
+                        <!-- ICONO: Tamaño GRANDE (icon-lg / w-8 h-8). Se añade 'icon-filter' -->
+                        <img src="img/igicono.png" alt="Icono de Instagram" class="icon-lg mr-4 object-contain icon-filter">
+                        Síguenos en Instagram
+                    </span>
+                    <svg class="w-7 h-7 opacity-70 group-hover:opacity-100 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+                </div>
+            </a>
+
+            <!-- 3. Botón de Página Web -->
+            <a href="https://coessensperfumeria.xo.je/pagina/?i=1" target="_blank" class="link-button group">
+                <div class="flex items-center justify-between w-full">
+                    <span class="flex items-center">
+                        <!-- ICONO: Tamaño Estándar (icon-md / w-7 h-7). Se añade 'icon-filter' -->
+                        <img src="img/motor-de-busqueda-web.png" alt="Icono de Tienda Online" class="icon-md mr-4 object-contain icon-filter">
+                        Visita Nuestra Tienda Online
+                    </span>
+                    <svg class="w-7 h-7 opacity-70 group-hover:opacity-100 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+                </div>
+            </a>
+
+            <!-- 4. Botón de TikTok -->
+            <a href="https://www.tiktok.com/@coessens_perfumeria?_r=1&_t=ZS-925nzLlHrdv" target="_blank" class="link-button group">
+                <div class="flex items-center justify-between w-full">
+                    <span class="flex items-center">
+                        <!-- ICONO: Tamaño GRANDE (icon-lg / w-8 h-8). Se añade 'icon-filter' -->
+                        <img src="img/tikitikiicon.png" alt="Icono de TikTok" class="icon-lg mr-4 object-contain icon-filter">
+                        Nuestros Videos en TikTok
+                    </span>
+                    <svg class="w-7 h-7 opacity-70 group-hover:opacity-100 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+                </div>
+            </a>
+
+            <!-- 5. Botón de Facebook -->
+            <a href="https://www.facebook.com/share/16a2X6ry3X/?mibextid=wwXIfr" target="_blank" class="link-button group">
+                <div class="flex items-center justify-between w-full">
+                    <span class="flex items-center">
+                        <!-- ICONO: Tamaño Estándar (icon-md / w-7 h-7). Se añade 'icon-filter' -->
+                        <img src="img/facebook.png" alt="Icono de Facebook" class="icon-md mr-4 object-contain icon-filter">
+                        Nuestra Página de Facebook
+                    </span>
+                    <svg class="w-7 h-7 opacity-70 group-hover:opacity-100 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+                </div>
+            </a>
+        </main>
+
+        <!-- Footer / Marca Personal -->
+        <footer class="mt-8 text-center text-xs text-text-light/70">
+            <p>Diseño exclusivo para Coessens Perfumería.</p>
+        </footer>
+
+    </div>
+
+    <!-- Script para inicializar los iconos y estilos -->
+    <script>
+        // Clase de utilidad para los botones de enlace (Link Buttons)
+        document.head.insertAdjacentHTML('beforeend', `
+            <style>
+                .link-button {
+                    display: flex;
+                    justify-content: center;
+                    align-items: center;
+                    width: 100%;
+                    padding: 1rem 1.5rem;
+                    background-color: #3b5a4e; /* Verde Musgo - Fondo por defecto */
+                    color: #e8d7b8; /* Oro Claro - Texto por defecto */
+                    border-radius: 0.75rem; /* rounded-xl */
+                    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.1);
+                    transition: background-color 0.3s, transform 0.1s, box-shadow 0.3s, color 0.3s;
+                    border: 1px solid #d4a76250; /* Borde sutil Oro Elegante */
+                }
+                
+                /* *** EFECTO HOVER PARA TODOS LOS BOTONES *** */
+                .link-button:hover {
+                    /* Aplica el Oro Elegante (#d4a762) como fondo intenso */
+                    background-color: #d4a762; 
+                    /* Cambia el texto a Verde Bosque Profundo (#2c4a40) */
+                    color: #2c4a40; 
+                    font-weight: 700; /* Texto más audaz en hover (ajustado de 600 a 700) */
+                    
+                    transform: translateY(-2px);
+                    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -4px rgba(0, 0, 0, 0.1);
+                    border-color: #d4a762; /* Borde fuerte */
+                }
+
+                /* Ajusta el color del icono de flecha SVG al hacer hover */
+                .link-button:hover svg {
+                    stroke: #2c4a40; 
+                    opacity: 1;
+                }
+
+                /* *** SOLUCIÓN CORREGIDA: HACE LOS ÍCONOS OSCUROS EN HOVER *** */
+                .link-button:hover img.icon-filter {
+                    /* Esto convierte el ícono a un tono oscuro, ideal para el fondo dorado claro. */
+                    filter: brightness(0) invert(0); 
+                    transition: none; 
+                }
+
+                /* FUERZA EL TAMAÑO DE LOS ICONOS DE IMAGEN (Clases ya definidas arriba) */
+                .icon-md {
+                    width: 1.75rem; /* w-7 */
+                    height: 1.75rem; /* h-7 */
+                }
+                .icon-lg {
+                    width: 2rem; /* w-8 */
+                    height: 2rem; /* h-8 */
+                }
+                
+                .link-button:active {
+                    transform: translateY(0);
+                    box-shadow: none;
+                }
+                
+                /* FUENTE DEL CUERPO (Cormorant Garamond) */
+                body {
+                    font-family: 'Cormorant Garamond', serif;
+                }
+            </style>
+        `);
+    </script>
+</body>
+</html>
